@@ -1,0 +1,456 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f270351d571e08245ab10caf98e62199, type: 3}
+  m_Name: Zone_EmberfallVale
+  m_EditorClassIdentifier: MmoSlice.Runtime::MmoSlice.ZoneDefinition
+  halfExtents: {x: 60, y: 60}
+  spawnPoint: {x: 0, y: -3}
+  spawnRadius: 3
+  circles:
+  - center: {x: 0, y: 5}
+    radius: 1.3
+    blocksSight: 1
+    style: 4
+  - center: {x: 24, y: 24}
+    radius: 0.8
+    blocksSight: 1
+    style: 4
+  - center: {x: 39, y: 17}
+    radius: 0.8
+    blocksSight: 1
+    style: 4
+  - center: {x: -43.260212, y: 16.225876}
+    radius: 0.7408773
+    blocksSight: 1
+    style: 0
+  - center: {x: -50.138084, y: 34.13411}
+    radius: 0.6060496
+    blocksSight: 1
+    style: 0
+  - center: {x: -10.19043, y: 24.632778}
+    radius: 0.69071776
+    blocksSight: 1
+    style: 0
+  - center: {x: -26.733711, y: 37.086098}
+    radius: 0.6781105
+    blocksSight: 1
+    style: 0
+  - center: {x: -48.693, y: 41.0867}
+    radius: 0.6247739
+    blocksSight: 1
+    style: 0
+  - center: {x: -18.77559, y: 38.607033}
+    radius: 0.6346156
+    blocksSight: 1
+    style: 0
+  - center: {x: -38.306133, y: 38.86382}
+    radius: 0.701089
+    blocksSight: 1
+    style: 0
+  - center: {x: -23.29739, y: 43.397575}
+    radius: 0.6230896
+    blocksSight: 1
+    style: 0
+  - center: {x: -28.414473, y: 46.9834}
+    radius: 0.7270713
+    blocksSight: 1
+    style: 0
+  - center: {x: -42.7927, y: 33.00519}
+    radius: 0.7611617
+    blocksSight: 1
+    style: 0
+  - center: {x: -40.897606, y: 5.009014}
+    radius: 0.61425734
+    blocksSight: 1
+    style: 0
+  - center: {x: -31.402609, y: 42.187973}
+    radius: 0.6137623
+    blocksSight: 1
+    style: 0
+  - center: {x: -16.028778, y: 28.024502}
+    radius: 0.6196623
+    blocksSight: 1
+    style: 0
+  - center: {x: -22.975304, y: 10.263581}
+    radius: 0.5999971
+    blocksSight: 1
+    style: 0
+  - center: {x: -14.891727, y: 21.947521}
+    radius: 0.74462795
+    blocksSight: 1
+    style: 0
+  - center: {x: -33.870193, y: 48.39851}
+    radius: 0.5809961
+    blocksSight: 1
+    style: 0
+  - center: {x: -20.572262, y: 32.605465}
+    radius: 0.7765914
+    blocksSight: 1
+    style: 0
+  - center: {x: -41.393818, y: 44.235725}
+    radius: 0.7473921
+    blocksSight: 1
+    style: 0
+  - center: {x: -33.913246, y: 36.91518}
+    radius: 0.5800762
+    blocksSight: 1
+    style: 0
+  - center: {x: -42.15737, y: 25.114056}
+    radius: 0.63338625
+    blocksSight: 1
+    style: 0
+  - center: {x: -44.563553, y: 8.594603}
+    radius: 0.62249744
+    blocksSight: 1
+    style: 0
+  - center: {x: -52.07043, y: 27.992525}
+    radius: 0.794873
+    blocksSight: 1
+    style: 0
+  - center: {x: -30.956736, y: 6.828474}
+    radius: 0.7972211
+    blocksSight: 1
+    style: 0
+  - center: {x: -39.46323, y: 12.083742}
+    radius: 0.6756227
+    blocksSight: 1
+    style: 0
+  - center: {x: -31.369646, y: 12.494901}
+    radius: 0.70092547
+    blocksSight: 1
+    style: 0
+  - center: {x: -17.870384, y: 7.2563076}
+    radius: 0.6227192
+    blocksSight: 1
+    style: 0
+  - center: {x: 18.168877, y: 27.367983}
+    radius: 1.1720103
+    blocksSight: 1
+    style: 1
+  - center: {x: 40.145504, y: 24.4384}
+    radius: 1.494954
+    blocksSight: 1
+    style: 1
+  - center: {x: 31.812353, y: 34.959843}
+    radius: 1.4813637
+    blocksSight: 1
+    style: 1
+  - center: {x: 51.27253, y: 20.844202}
+    radius: 1.4781947
+    blocksSight: 1
+    style: 1
+  - center: {x: 31.95282, y: 7.279377}
+    radius: 1.4745637
+    blocksSight: 1
+    style: 1
+  - center: {x: 32.42594, y: 42.712276}
+    radius: 1.1672204
+    blocksSight: 1
+    style: 1
+  - center: {x: 41.340385, y: 6.2663116}
+    radius: 1.0790119
+    blocksSight: 1
+    style: 1
+  - center: {x: 24.463764, y: 38.897392}
+    radius: 1.4412594
+    blocksSight: 1
+    style: 1
+  - center: {x: 44.622406, y: 36.97907}
+    radius: 1.7923039
+    blocksSight: 1
+    style: 1
+  - center: {x: 17.6961, y: 35.072815}
+    radius: 1.6968565
+    blocksSight: 1
+    style: 1
+  - center: {x: 15.605097, y: 18.457365}
+    radius: 1.0894486
+    blocksSight: 1
+    style: 1
+  - center: {x: 47.096333, y: 11.994908}
+    radius: 1.691945
+    blocksSight: 1
+    style: 1
+  - center: {x: -2.9566422, y: -56.705605}
+    radius: 0.6274157
+    blocksSight: 1
+    style: 0
+  - center: {x: -6.493288, y: -46.81358}
+    radius: 0.5964081
+    blocksSight: 1
+    style: 0
+  - center: {x: 11.649243, y: -32.07001}
+    radius: 0.5793971
+    blocksSight: 1
+    style: 0
+  - center: {x: 5.2859607, y: -53.889637}
+    radius: 0.6640881
+    blocksSight: 1
+    style: 0
+  - center: {x: -1.5391927, y: -23.61175}
+    radius: 0.7451241
+    blocksSight: 1
+    style: 0
+  - center: {x: 17.61944, y: -29.647388}
+    radius: 0.73929465
+    blocksSight: 1
+    style: 0
+  - center: {x: -11.238427, y: -44.50154}
+    radius: 0.6910166
+    blocksSight: 1
+    style: 0
+  - center: {x: -8.116076, y: -26.74561}
+    radius: 0.57054454
+    blocksSight: 1
+    style: 0
+  - center: {x: -9.267917, y: -37.21812}
+    radius: 0.72213596
+    blocksSight: 1
+    style: 0
+  - center: {x: 16.547834, y: -39.441254}
+    radius: 0.5836425
+    blocksSight: 1
+    style: 0
+  - center: {x: 11.040102, y: -24.590767}
+    radius: 0.5987073
+    blocksSight: 1
+    style: 0
+  - center: {x: 23.05242, y: -39.399326}
+    radius: 0.6215499
+    blocksSight: 1
+    style: 0
+  - center: {x: -7.0928555, y: -32.647884}
+    radius: 0.6777238
+    blocksSight: 1
+    style: 0
+  - center: {x: 20.100779, y: -46.240597}
+    radius: 0.5881597
+    blocksSight: 1
+    style: 0
+  - center: {x: 13.120724, y: -44.146935}
+    radius: 0.70677686
+    blocksSight: 1
+    style: 0
+  - center: {x: -10.344269, y: 37.96574}
+    radius: 0.6931531
+    blocksSight: 1
+    style: 0
+  - center: {x: 21.853483, y: -4.732567}
+    radius: 0.6968712
+    blocksSight: 1
+    style: 0
+  - center: {x: 28.873606, y: 1.3200481}
+    radius: 0.77667105
+    blocksSight: 1
+    style: 0
+  - center: {x: 52.99464, y: 14.387065}
+    radius: 0.58396924
+    blocksSight: 1
+    style: 0
+  - center: {x: 52.155193, y: -8.100568}
+    radius: 0.61826503
+    blocksSight: 1
+    style: 0
+  - center: {x: 25.109877, y: 11.152785}
+    radius: 0.7767036
+    blocksSight: 1
+    style: 0
+  - center: {x: 46.777534, y: 29.792295}
+    radius: 0.7006209
+    blocksSight: 1
+    style: 0
+  - center: {x: -33.52431, y: -42.898907}
+    radius: 0.8007389
+    blocksSight: 1
+    style: 0
+  - center: {x: -39.95889, y: -34.536427}
+    radius: 0.5928353
+    blocksSight: 1
+    style: 0
+  - center: {x: 56.13032, y: -3.7494705}
+    radius: 0.55718225
+    blocksSight: 1
+    style: 0
+  - center: {x: -25.557241, y: -21.458832}
+    radius: 0.8340893
+    blocksSight: 1
+    style: 0
+  - center: {x: 11.230128, y: 33.55834}
+    radius: 0.74047154
+    blocksSight: 1
+    style: 0
+  - center: {x: -16.419214, y: -48.22536}
+    radius: 0.7668903
+    blocksSight: 1
+    style: 0
+  - center: {x: 33.90897, y: -43.460712}
+    radius: 0.68735313
+    blocksSight: 1
+    style: 0
+  - center: {x: -34.55699, y: -2.2741432}
+    radius: 0.84259176
+    blocksSight: 1
+    style: 0
+  - center: {x: 31.76182, y: -36.751583}
+    radius: 0.6795673
+    blocksSight: 1
+    style: 0
+  - center: {x: 22.064018, y: -22.229782}
+    radius: 0.60077846
+    blocksSight: 1
+    style: 0
+  - center: {x: -10.029451, y: 30.237076}
+    radius: 0.6335698
+    blocksSight: 1
+    style: 0
+  - center: {x: -1.2645205, y: 20.527323}
+    radius: 0.8173561
+    blocksSight: 1
+    style: 0
+  - center: {x: -25.251535, y: -37.584316}
+    radius: 0.6497317
+    blocksSight: 1
+    style: 0
+  - center: {x: -10.085503, y: -51.474247}
+    radius: 0.5666876
+    blocksSight: 1
+    style: 0
+  - center: {x: -20.76932, y: -5.4306874}
+    radius: 0.6847872
+    blocksSight: 1
+    style: 0
+  - center: {x: 46.050045, y: -11.29282}
+    radius: 0.8303671
+    blocksSight: 1
+    style: 0
+  - center: {x: -34.07658, y: -8.025564}
+    radius: 0.6472303
+    blocksSight: 1
+    style: 0
+  - center: {x: 27.842579, y: -25.128263}
+    radius: 0.7846063
+    blocksSight: 1
+    style: 0
+  - center: {x: -44.382248, y: -15.7829075}
+    radius: 0.76772094
+    blocksSight: 1
+    style: 0
+  - center: {x: 21.986752, y: -52.62481}
+    radius: 0.8163825
+    blocksSight: 1
+    style: 0
+  - center: {x: 37.426037, y: -5.3572655}
+    radius: 0.64118713
+    blocksSight: 1
+    style: 0
+  - center: {x: -36.53832, y: -30.403807}
+    radius: 0.7147106
+    blocksSight: 1
+    style: 0
+  - center: {x: -56.641605, y: 1.9303603}
+    radius: 0.84795946
+    blocksSight: 1
+    style: 0
+  - center: {x: -49.76995, y: 19.370102}
+    radius: 0.72996783
+    blocksSight: 1
+    style: 0
+  - center: {x: 38.678867, y: -32.070805}
+    radius: 0.82759285
+    blocksSight: 1
+    style: 0
+  - center: {x: 11.714182, y: -55.738087}
+    radius: 0.76297253
+    blocksSight: 1
+    style: 0
+  - center: {x: -9.728091, y: 55.50385}
+    radius: 1.2719675
+    blocksSight: 1
+    style: 1
+  - center: {x: 20.15984, y: -13.413205}
+    radius: 1.1167471
+    blocksSight: 1
+    style: 1
+  - center: {x: -32.060173, y: 28.16856}
+    radius: 0.94006056
+    blocksSight: 1
+    style: 1
+  - center: {x: -12.766222, y: -30.075884}
+    radius: 0.97385406
+    blocksSight: 1
+    style: 1
+  - center: {x: 51.72382, y: 2.8695948}
+    radius: 1.438738
+    blocksSight: 1
+    style: 1
+  - center: {x: -0.4616452, y: 30.492346}
+    radius: 1.0832816
+    blocksSight: 1
+    style: 1
+  - center: {x: 50.56859, y: -23.56081}
+    radius: 1.5908104
+    blocksSight: 1
+    style: 1
+  - center: {x: -30.284393, y: -49.383404}
+    radius: 1.255423
+    blocksSight: 1
+    style: 1
+  - center: {x: -12.143916, y: -18.908997}
+    radius: 1.5801971
+    blocksSight: 1
+    style: 1
+  - center: {x: 14.2219715, y: 45.66167}
+    radius: 1.074939
+    blocksSight: 1
+    style: 1
+  boxes:
+  - center: {x: -14, y: 2}
+    halfSize: {x: 3, y: 2.5}
+    blocksSight: 1
+    style: 2
+  - center: {x: 13.5, y: 1}
+    halfSize: {x: 3.5, y: 2.5}
+    blocksSight: 1
+    style: 2
+  - center: {x: -11, y: -10}
+    halfSize: {x: 3, y: 3}
+    blocksSight: 1
+    style: 2
+  - center: {x: 11, y: -11}
+    halfSize: {x: 2.5, y: 3}
+    blocksSight: 1
+    style: 2
+  - center: {x: 22, y: 13}
+    halfSize: {x: 4, y: 0.6}
+    blocksSight: 1
+    style: 3
+  - center: {x: 42, y: 28}
+    halfSize: {x: 0.6, y: 4.5}
+    blocksSight: 1
+    style: 3
+  - center: {x: 33, y: 33}
+    halfSize: {x: 3.5, y: 0.6}
+    blocksSight: 1
+    style: 3
+  camps:
+  - mob: {fileID: 11400000, guid: 80bee24bb0e027e48a778d649169ac88, type: 2}
+    center: {x: -30, y: 24}
+    radius: 9
+    count: 8
+  - mob: {fileID: 11400000, guid: 61ff6107d662fe0489b9d668f653c314, type: 2}
+    center: {x: 32, y: 22}
+    radius: 8
+    count: 6
+  - mob: {fileID: 11400000, guid: 80bee24bb0e027e48a778d649169ac88, type: 2}
+    center: {x: 4, y: -38}
+    radius: 8
+    count: 6

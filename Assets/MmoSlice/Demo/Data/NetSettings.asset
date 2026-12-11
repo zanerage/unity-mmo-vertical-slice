@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3718e23952b6b644949810d852e761b, type: 3}
+  m_Name: NetSettings
+  m_EditorClassIdentifier: MmoSlice.Runtime::MmoSlice.NetSettings
+  tickRate: 30
+  entityRadius: 0.45
+  snapshotIntervalTicks: 2
+  interpolationDelay: 0.15
+  maxExtrapolation: 0.2
+  idleKeepAliveTicks: 15
+  predictionBufferSize: 128
+  inputRedundancy: 3
+  reconcileEpsilon: 0.01
+  correctionSmoothing: 0.12
+  snapDistance: 4
+  maxInputBurst: 8
+  maxInputTickGap: 300
+  interestCellSize: 10
+  interestViewCells: 2
+  interestRebuildTicks: 6
+  rangeTolerance: 0.75
+  globalCooldown: 1
+  playerRespawnSeconds: 5
+  corpseSeconds: 2
+  maxLevel: 20
+  chatMaxLength: 160
+  chatBurst: 4
+  chatRefillSeconds: 1.5
+  partyMaxSize: 5
+  partyInviteSeconds: 30
+  partyShareRange: 40
+  partyBonusPerMember: 0.1
+  saveIntervalSeconds: 20

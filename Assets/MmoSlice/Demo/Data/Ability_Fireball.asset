@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 732c0cf8cf0ad2f46a067856e5be12b4, type: 3}
+  m_Name: Ability_Fireball
+  m_EditorClassIdentifier: MmoSlice.Runtime::MmoSlice.AbilityDefinition
+  displayName: Fireball
+  glyph: F
+  color: {r: 1, g: 0.45, b: 0.2, a: 1}
+  kind: 0
+  range: 16
+  radius: 0
+  cooldown: 4
+  manaCost: 18
+  minAmount: 26
+  maxAmount: 36
+  requiresLineOfSight: 1
+  triggersGlobalCooldown: 1

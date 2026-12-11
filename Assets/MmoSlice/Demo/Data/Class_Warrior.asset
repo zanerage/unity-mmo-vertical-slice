@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ef16130eeb68b74da9d8a8167d60c09, type: 3}
+  m_Name: Class_Warrior
+  m_EditorClassIdentifier: MmoSlice.Runtime::MmoSlice.ClassDefinition
+  classId: warrior
+  displayName: Warrior
+  color: {r: 0.86, g: 0.42, b: 0.24, a: 1}
+  baseHealth: 140
+  healthPerLevel: 20
+  baseMana: 50
+  manaPerLevel: 4
+  healthRegen: 1.5
+  manaRegen: 3
+  moveSpeed: 6
+  autoAttack: {fileID: 11400000, guid: 1f250ec906fe4f94096232f0e3f2e911, type: 2}
+  abilities:
+  - {fileID: 11400000, guid: 9d99b48a852bfd24e8de8317a87a3a86, type: 2}
+  - {fileID: 11400000, guid: 9ac6e17c172d6f649b94c3463cc0d83a, type: 2}
+  - {fileID: 11400000, guid: d4f568675d12ebb41a4a8eff6d60822f, type: 2}

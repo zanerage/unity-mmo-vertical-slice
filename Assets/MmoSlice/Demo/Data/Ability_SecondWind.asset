@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 732c0cf8cf0ad2f46a067856e5be12b4, type: 3}
+  m_Name: Ability_SecondWind
+  m_EditorClassIdentifier: MmoSlice.Runtime::MmoSlice.AbilityDefinition
+  displayName: Second Wind
+  glyph: +
+  color: {r: 0.45, g: 0.95, b: 0.5, a: 1}
+  kind: 2
+  range: 0
+  radius: 0
+  cooldown: 18
+  manaCost: 15
+  minAmount: 40
+  maxAmount: 55
+  requiresLineOfSight: 1
+  triggersGlobalCooldown: 1

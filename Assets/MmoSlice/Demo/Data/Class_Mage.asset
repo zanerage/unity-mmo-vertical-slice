@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ef16130eeb68b74da9d8a8167d60c09, type: 3}
+  m_Name: Class_Mage
+  m_EditorClassIdentifier: MmoSlice.Runtime::MmoSlice.ClassDefinition
+  classId: mage
+  displayName: Mage
+  color: {r: 0.38, g: 0.5, b: 0.95, a: 1}
+  baseHealth: 95
+  healthPerLevel: 12
+  baseMana: 120
+  manaPerLevel: 12
+  healthRegen: 1
+  manaRegen: 6
+  moveSpeed: 6
+  autoAttack: {fileID: 11400000, guid: 9a2ea68cddbb34a4696a656b4905dd24, type: 2}
+  abilities:
+  - {fileID: 11400000, guid: 0ed9631f0b3f2fa419625666c4ec6d5e, type: 2}
+  - {fileID: 11400000, guid: 07ba2c99fec89e84a84a6baf86c3afdb, type: 2}
+  - {fileID: 11400000, guid: 4baf14fb9f69cbc49851a06e97c7b988, type: 2}

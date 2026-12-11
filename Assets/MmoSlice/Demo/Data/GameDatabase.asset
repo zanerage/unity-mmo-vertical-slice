@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdcb8fd27b8e57444a7debcad11f7ab0, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier: MmoSlice.Runtime::MmoSlice.GameDatabase
+  settings: {fileID: 11400000, guid: 7213097824e74a44bb0bd4fe9bdb7d5a, type: 2}
+  zone: {fileID: 11400000, guid: 318bc57fff7d05a43af8b2da65604e57, type: 2}
+  classes:
+  - {fileID: 11400000, guid: b7a812d43fdb0d44580ba235871231cb, type: 2}
+  - {fileID: 11400000, guid: b6e82961916be804f86a2ab534be6f4f, type: 2}
+  mobs:
+  - {fileID: 11400000, guid: 80bee24bb0e027e48a778d649169ac88, type: 2}
+  - {fileID: 11400000, guid: 61ff6107d662fe0489b9d668f653c314, type: 2}
+  playerPrefab: {fileID: 5595263222351680505, guid: a3a5effed243c16409d70c8f5ebe0501, type: 3}
+  mobPrefab: {fileID: 1493284170965704233, guid: a1dc8250eb472b446aacc0a488190867, type: 3}

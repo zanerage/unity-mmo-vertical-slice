@@ -1,0 +1,19 @@
+{
+    "name": "MmoSlice.Demo",
+    "rootNamespace": "MmoSlice.Demo",
+    "references": [
+        "MmoSlice.Runtime",
+        "Unity.Netcode.Runtime",
+        "Unity.Collections",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
