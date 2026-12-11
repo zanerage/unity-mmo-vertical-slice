@@ -1,0 +1,23 @@
+{
+  "name": "mmo-slice-backend",
+  "version": "1.0.0",
+  "description": "Account, character and session API for the MMO vertical slice",
+  "type": "module",
+  "main": "src/index.js",
+  "license": "MIT",
+  "author": "Mario Antolovic",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  }
+}
